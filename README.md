@@ -54,4 +54,37 @@ O banco de dados possui 13 tabelas:
 
 ## Organização dos arquivos
 
+```text
+salao-estetica-banco-de-dados/
+│
+├── README.md
+│
+├── modelagem/
+│   └── modelo_logico.pdf
+│
+└── sql/
+    ├── 01_modelo_fisico.sql
+    ├── 02_dados.sql
+    └── 03_crud.sql
 ```
+
+## Scripts SQL
+
+| Arquivo | Descrição |
+|---|---|
+| `01_modelo_fisico.sql` | Criação do banco de dados, tabelas, chaves primárias, chaves estrangeiras e restrições. |
+| `02_dados.sql` | Inserção de dados de exemplo para testes e demonstração. |
+| `03_crud.sql` | Exemplos de operações CREATE, READ, UPDATE e DELETE. |
+
+## Como executar
+
+1. Abra o phpMyAdmin ou outro cliente compatível com MySQL.
+2. Execute `01_modelo_fisico.sql` para criar o banco de dados e suas tabelas.
+3. Execute `02_dados.sql` para inserir os dados de exemplo.
+4. Execute `03_crud.sql` para testar as operações de manipulação e consulta.
+
+**Atenção:** o script de criação contém `DROP DATABASE IF EXISTS`. Portanto, sua execução recria o banco e apaga os dados anteriormente armazenados nele.
+
+## Objetivo acadêmico
+
+Aplicar conceitos de modelagem e implementação de bancos de dados relacionais, relacionamentos entre entidades, integridade referencial, consultas SQL e manipulação de dados por meio das operações CRUD.
